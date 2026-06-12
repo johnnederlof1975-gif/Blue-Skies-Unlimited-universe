@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blue Skies Unlimited universe — voor partners</title>
+<style>
+  :root{
+    --navy:#0B1F4D;
+    --blue:#0391FD;
+    --coral:#F2674A;
+    --coral-d:#E0522E;
+    --bg:#F2F7FD;
+    --card:#FFFFFF;
+    --ink:#2A3550;
+    --mute:#8A97AD;
+    --line:#DCE4EE;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Segoe UI',Calibri,Arial,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.6;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Hero (dark) ---------- */
+  .hero{
+    background:var(--navy);
+    color:#fff;
+    text-align:center;
+    padding:90px 24px 80px;
+    position:relative;
+    border-top:6px solid var(--blue);
+  }
+  .pill{
+    display:inline-block;
+    border:1px solid rgba(255,255,255,.35);
+    border-radius:20px;
+    padding:7px 18px;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:2px;
+    color:#CAD7EE;
+    margin-bottom:28px;
+  }
+  .hero h1{
+    font-size:46px;
+    font-weight:800;
+    line-height:1.15;
+    margin-bottom:20px;
+  }
+  .hero p.sub{
+    font-size:18px;
+    color:#C7D3E8;
+    max-width:680px;
+    margin:0 auto 22px;
+  }
+  .hero .tag{
+    color:var(--coral);
+    font-weight:700;
+    letter-spacing:3px;
+    font-size:12px;
+  }
+  .hero .logo{
+    width:min(420px,80%);
+    height:auto;
+    border-radius:16px;
+    background:#fff;
+    padding:10px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+    margin-bottom:30px;
+    display:block;
+    margin-left:auto;margin-right:auto;
+  }
+
+  /* ---------- Sections ---------- */
+  section{padding:64px 0}
+  .title{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:8px;
+  }
+  .title .sq{
+    width:18px;height:18px;
+    background:var(--coral);
+    border-radius:2px;
+    flex:none;
+  }
+  .title h2{
+    font-size:30px;
+    font-weight:800;
+    color:var(--navy);
+  }
+  .lead{
+    color:var(--mute);
+    font-style:italic;
+    margin:4px 0 28px 32px;
+    font-size:16px;
+  }
+
+  /* ---------- Cards ---------- */
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:30px;
+    box-shadow:0 6px 18px rgba(159,176,198,.18);
+  }
+  .icon{
+    width:54px;height:54px;
+    border-radius:50%;
+    background:var(--coral);
+    color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-size:22px;font-weight:700;
+    margin-bottom:16px;
+  }
+  .card h3{font-size:20px;color:var(--navy);margin-bottom:12px}
+  .card p{font-size:15px}
+
+  .badge{
+    display:inline-block;
+    border-radius:8px;
+    padding:7px 16px;
+    font-size:11px;font-weight:700;letter-spacing:2px;
+    color:#fff;margin-bottom:14px;
+  }
+  .badge.blue{background:var(--blue)}
+  .badge.coral{background:var(--coral)}
+  .meta{color:var(--coral);font-weight:700;font-size:14px;margin-bottom:8px}
+
+  /* ---------- Personalisatie split ---------- */
+  .split{display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+  .split ul{list-style:none}
+  .split li{
+    position:relative;padding-left:22px;margin-bottom:14px;font-size:15px;
+  }
+  .split li::before{
+    content:"";position:absolute;left:0;top:9px;
+    width:8px;height:8px;border-radius:50%;background:var(--coral);
+  }
+  .panel{
+    background:var(--navy);color:#fff;border-radius:14px;padding:30px;
+  }
+  .panel .k{font-size:11px;letter-spacing:3px;color:var(--blue);font-weight:700}
+  .panel .big{font-size:46px;font-weight:800;margin:6px 0 10px}
+  .panel .small{color:#C7D3E8;font-size:14px;margin-bottom:18px}
+  .panel hr{border:none;border-top:1px solid #23396B;margin:16px 0}
+  .panel .scale{color:var(--coral);font-size:22px;font-weight:800}
+
+  /* ---------- Closing ---------- */
+  .closing{
+    background:var(--navy);color:#fff;text-align:center;
+    padding:80px 24px;border-top:6px solid var(--blue);
+  }
+  .closing h2{font-size:38px;font-weight:800;margin:16px 0}
+  .closing p{color:#C7D3E8;font-size:17px;max-width:640px;margin:0 auto 28px}
+  .btn{
+    display:inline-block;background:var(--coral);color:#fff;
+    text-decoration:none;font-weight:700;font-size:15px;
+    padding:15px 34px;border-radius:10px;transition:background .2s;
+  }
+  .btn:hover{background:var(--coral-d)}
+
+  footer{
+    text-align:center;padding:26px;color:var(--mute);
+    font-size:11px;letter-spacing:2px;font-weight:700;background:var(--bg);
+  }
+
+  /* ---------- Form ---------- */
+  .field{margin-bottom:18px}
+  .field label{
+    display:block;font-size:13px;font-weight:700;color:var(--navy);
+    margin-bottom:6px;letter-spacing:.5px;
+  }
+  .field input,.field textarea{
+    width:100%;
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:12px 14px;
+    font-size:15px;
+    font-family:inherit;
+    color:var(--ink);
+    background:#fff;
+    transition:border-color .2s;
+  }
+  .field input:focus,.field textarea:focus{
+    outline:none;border-color:var(--blue);
+  }
+  .field textarea{resize:vertical}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:760px){
+    .hero h1{font-size:32px}
+    .grid-2,.grid-3,.split{grid-template-columns:1fr}
+    .title h2{font-size:24px}
+  }
+</style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <img src="logo_web.png" alt="Blue Skies Unlimited universe" class="logo">
+    <p class="sub">Personal finance, toegankelijk gemaakt — een schaalbaar educatieplatform naast Blue Skies Unlimited Capital.</p>
+    <span class="tag">VOOR PARTNERS &amp; INVESTEERDERS</span>
+  </header>
+
+  <!-- PROPOSITIE & MARKTKANS -->
+  <section>
+    <div class="wrap">
+      <div class="title"><span class="sq"></span><h2>Propositie &amp; marktkans</h2></div>
+      <div class="grid-2" style="margin-top:28px">
+        <div class="card">
+          <div class="icon">✦</div>
+          <h3>De propositie</h3>
+          <p>Blue Skies Unlimited universe is de educatie- en merkuitbreiding van Blue Skies Unlimited Capital. Het vertaalt financiële kennis naar een toegankelijk, gepersonaliseerd product voor een brede doelgroep die tot nu toe buiten beeld bleef: mensen zonder affiniteit met geldzaken.</p>
+        </div>
+        <div class="card">
+          <div class="icon">↗</div>
+          <h3>De marktkans</h3>
+          <p>Een groot deel van de bevolking vermijdt financiële planning door onzekerheid en complexiteit — niet door gebrek aan interesse. Dit is een onderbenutte markt. Het universe positioneert zich precies in dat gat met een laagdrempelig, schaalbaar en herkenbaar aanbod.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HET PRODUCT -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="title"><span class="sq"></span><h2>Het product</h2></div>
+      <p class="lead">Twee gestandaardiseerde, herbruikbare formats — per ontvanger gepersonaliseerd.</p>
+      <div class="grid-2">
+        <div class="card">
+          <span class="badge blue">FORMAT 1</span>
+          <h3>De Handout</h3>
+          <p class="meta">± 14 slides</p>
+          <p>Een compleet financieel plan in beknopte vorm. Snel overzicht, direct toepasbaar, persoonlijk gericht aan de ontvanger.</p>
+        </div>
+        <div class="card">
+          <span class="badge coral">FORMAT 2</span>
+          <h3>De Cursus</h3>
+          <p class="meta">6 onderdelen</p>
+          <p>Een uitgebreider, modulair leertraject. Diept elk thema verder uit en bouwt kennis stap voor stap op.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONDERSCHEIDEND VERMOGEN -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="title"><span class="sq"></span><h2>Onderscheidend vermogen</h2></div>
+      <div class="grid-3" style="margin-top:28px">
+        <div class="card">
+          <div class="icon">Aa</div>
+          <h3>Heldere taal</h3>
+          <p>Financiële kennis in begrijpelijke, alledaagse taal — geen jargon, geen drempel.</p>
+        </div>
+        <div class="card">
+          <div class="icon">◆</div>
+          <h3>Sterk merk</h3>
+          <p>Eén consistente visuele identiteit over alle producten heen, herkenbaar en professioneel.</p>
+        </div>
+        <div class="card">
+          <div class="icon">→</div>
+          <h3>Actiegericht</h3>
+          <p>Reflectievragen en opdrachten zorgen dat gebruikers niet alleen lezen, maar handelen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERSONALISATIE -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="title"><span class="sq"></span><h2>Personalisatie als motor</h2></div>
+      <div class="split" style="margin-top:28px">
+        <div class="card">
+          <h3>Waarde + efficiëntie tegelijk</h3>
+          <ul style="margin-top:14px">
+            <li>Personalisatie per ontvanger verhoogt betrokkenheid en ervaren waarde — elk document voelt als een eigen plan.</li>
+            <li>De vaste, herbruikbare structuur garandeert efficiënte productie en consistente kwaliteit op schaal.</li>
+            <li>Het educatieve product verbindt nieuwe doelgroepen direct met de kernactiviteiten van Blue Skies Unlimited Capital.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <div class="k">PERSOONLIJK</div>
+          <div class="big">1-op-1</div>
+          <div class="small">Elk document draagt de naam en situatie van de ontvanger.</div>
+          <hr>
+          <div class="scale">Schaalbaar</div>
+          <div class="small" style="margin-top:6px">Vaste templates, oneindig herbruikbaar.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <div class="closing">
+    <span class="pill">BLUE SKIES UNLIMITED CAPITAL</span>
+    <h2>Eén merk, twee werelden</h2>
+    <p>Blue Skies Unlimited Capital bouwt vermogen. Het universe bouwt mensen die daar klaar voor zijn.</p>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" style="padding-top:64px">
+    <div class="wrap" style="max-width:680px;text-align:center">
+      <div class="title" style="justify-content:center"><span class="sq"></span><h2>Laten we samen bouwen</h2></div>
+      <p class="lead" style="margin-left:0;text-align:center">Klik hieronder en je mailapp opent met ons adres al ingevuld.</p>
+      <div class="card">
+        <p style="margin-bottom:22px">Heb je een vraag of wil je samenwerken? Stuur ons gerust een bericht — we reageren snel.</p>
+        <a class="btn" href="mailto:johnnederlof1975@gmail.com?subject=Contact%20via%20Blue%20Skies%20Unlimited%20universe">Stuur een e-mail</a>
+        <p style="margin-top:18px;font-size:13px;color:var(--mute)">johnnederlof1975@gmail.com</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>BLUE SKIES UNLIMITED UNIVERSE</footer>
+
+</body>
+</html>
